@@ -16,3 +16,9 @@ The system SHALL move every stocked item from a source location to a destination
 - UT-IC-003-001-001
 - UT-IC-003-001-002
 - UT-IC-003-001-003
+
+## Relationships
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/BR-IC-003-location-decommissioning-transfers.md`
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-003-transfer-all-stock-and-decommission-a-location.md`
+**Tests:** UAT-IC-003, UT-IC-003-001-001, UT-IC-003-001-002, UT-IC-003-001-003

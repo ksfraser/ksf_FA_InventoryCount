@@ -20,3 +20,8 @@ The business requires:
 - FR-IC-004-001 (holding tank configuration)
 - FR-IC-004-002 (schema install: scans table, trigger, history table)
 - FR-IC-004-003 (security areas & menu integration)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-004-configure-holding-tank-install-schema-and-secure.md`
+**Tests:** UAT-IC-004, UT-IC-004-001-001, UT-IC-004-002-001, UT-IC-004-002-002, UT-IC-004-002-003, UT-IC-004-002-004

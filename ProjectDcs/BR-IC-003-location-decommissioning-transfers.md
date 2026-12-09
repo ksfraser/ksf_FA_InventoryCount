@@ -17,3 +17,8 @@ count will follow later.
 ## Related
 
 - FR-IC-003-001 (transfer all stock between locations)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-003-transfer-all-stock-and-decommission-a-location.md`
+**Tests:** UAT-IC-003, UT-IC-003-001-001, UT-IC-003-001-002, UT-IC-003-001-003

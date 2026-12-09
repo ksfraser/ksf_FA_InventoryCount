@@ -1,5 +1,7 @@
 # UC-IC-011 — Have Holding Tank for Over/Under [BReq]
 
+> **ARCHIVED** — superseded by `ksf_FA_InventoryCount/ProjectDcs/UC-IC-001-perform-an-inventory-count.md`, `ksf_FA_InventoryCount/ProjectDcs/UC-IC-004-configure-holding-tank-install-schema-and-secure.md`. Retained for Mantis provenance; do not edit.
+
 @BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000177
 Status: Imported (open / open) — needs review
 Module: ksf_FA_InventoryCount
@@ -23,16 +25,18 @@ The location needs to be a location within FA so that the inventory count is the
 
 ## Relationships
 
-**Parent:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-008-count-inventory-breq.md` ([#0000170](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=170))
+**Superseded by:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-001-perform-an-inventory-count.md`, `ksf_FA_InventoryCount/ProjectDcs/UC-IC-004-configure-holding-tank-install-schema-and-secure.md`
 
-**Children:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-012-holding-tank-config-freq.md` ([#0000178](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=178))
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/archive/UC-IC-008-count-inventory-breq.md` ([#0000170](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=170))
+
+**Children:** `ksf_FA_InventoryCount/ProjectDcs/archive/UC-IC-012-holding-tank-config-freq.md` ([#0000178](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=178))
 
 **Related:** _none_
 
 ## Source & traceability
 
 - **Mantis:** [#0000177](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=177) (project: FA - Inventory Taking Module)
-- **Import log:** [`ProjectDcs/MANTIS-IMPORT.md`](MANTIS-IMPORT.md)
+- **Import log:** [`ProjectDcs/MANTIS-IMPORT.md`](../MANTIS-IMPORT.md)
 - **Doc:** `UC-IC-011-have-holding-tank-for-over-under-breq.md`
 - **Original Mantis status:** open / open
 

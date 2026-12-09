@@ -16,3 +16,9 @@ On processing, the system SHALL refresh QOH, book compensating stock transfers t
 - UT-IC-001-005-003
 - UT-IC-001-005-004
 - UT-IC-004-001-001
+
+## Relationships
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/BR-IC-001-perform-inventory-counts.md`
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-001-perform-an-inventory-count.md`
+**Tests:** UAT-IC-001, UT-IC-001-005-001, UT-IC-001-005-002, UT-IC-001-005-003, UT-IC-001-005-004, UT-IC-001-005-005

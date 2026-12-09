@@ -35,3 +35,8 @@ automatically adjusting stock through a controlled HOLDING tank location.
 - FR-IC-001-005 (processing/adjustments)
 
 *Mantis:* #0002668 `[BReq] Record counted data`
+
+## Relationships
+
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-001-perform-an-inventory-count.md`, `ksf_FA_InventoryCount/ProjectDcs/UC-IC-002-bulk-import-and-export-counts.md`
+**Tests:** UAT-IC-001, UAT-IC-002, UT-IC-001-001-001, UT-IC-001-001-002, UT-IC-001-002-001, UT-IC-001-003-001, UT-IC-001-003-002, UT-IC-001-003-003, UT-IC-001-004-001, UT-IC-001-004-002, UT-IC-001-004-003, UT-IC-001-004-004, UT-IC-001-005-001, UT-IC-001-005-002, UT-IC-001-005-003, UT-IC-001-005-004, UT-IC-001-005-005, UT-IC-002-001-001, UT-IC-002-001-002, UT-IC-002-001-003, UT-IC-002-002-001

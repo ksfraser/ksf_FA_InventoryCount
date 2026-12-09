@@ -15,3 +15,9 @@ number of days (or never counted).
 
 Data source exists: `DbCountRepository::lastCountDate()` /
 `0_ksf_inventory_count_history`. Requires an aggregate query + UI report page.
+
+## Relationships
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/BR-IC-005-record-counted-data.md`
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-005-record-and-report-counted-data.md`
+**Tests:** UAT-IC-005, UT-IC-005-001-001

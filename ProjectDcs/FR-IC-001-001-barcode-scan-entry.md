@@ -13,3 +13,9 @@ The system SHALL provide a scan form on the Inventory Taking page where a scanne
 
 - UT-IC-001-001-001
 - UT-IC-001-001-002
+
+## Relationships
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/BR-IC-001-perform-inventory-counts.md`
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-001-perform-an-inventory-count.md`
+**Tests:** UAT-IC-001, UT-IC-001-001-001, UT-IC-001-001-002

@@ -13,3 +13,9 @@ The system SHALL compute, per line, the variance between counted quantity and sy
 - UT-IC-001-004-002
 - UT-IC-001-004-003
 - UT-IC-001-004-004
+
+## Relationships
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/BR-IC-001-perform-inventory-counts.md`
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-001-perform-an-inventory-count.md`
+**Tests:** UAT-IC-001, UT-IC-001-004-001, UT-IC-001-004-002, UT-IC-001-004-003, UT-IC-001-004-004

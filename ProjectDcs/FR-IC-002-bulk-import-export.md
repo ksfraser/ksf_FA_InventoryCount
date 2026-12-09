@@ -28,3 +28,9 @@ The system SHALL export the current count cart as CSV with columns:
 ## Related UT/UAT
 - UT-IC-002-001-001, UT-IC-002-001-002, UT-IC-002-001-003
 - UT-IC-002-002-001
+
+## Relationships
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/BR-IC-001-perform-inventory-counts.md`
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-002-bulk-import-and-export-counts.md`
+**Tests:** UAT-IC-002, UT-IC-002-001-001, UT-IC-002-001-002, UT-IC-002-001-003, UT-IC-002-002-001

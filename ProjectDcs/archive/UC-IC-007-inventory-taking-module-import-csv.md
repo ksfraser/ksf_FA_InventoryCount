@@ -1,5 +1,7 @@
 # UC-IC-007 — Inventory Taking Module - Import CSV
 
+> **ARCHIVED** — superseded by `ksf_FA_InventoryCount/ProjectDcs/UC-IC-002-bulk-import-and-export-counts.md`. Retained for Mantis provenance; do not edit.
+
 @BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000056
 Status: Imported (new / open) — needs review
 Module: ksf_FA_InventoryCount
@@ -27,6 +29,8 @@ Which version changes which routine to use - 1 per line is equivalent to scannin
 
 ## Relationships
 
+**Superseded by:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-002-bulk-import-and-export-counts.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_
@@ -36,7 +40,7 @@ Which version changes which routine to use - 1 per line is equivalent to scannin
 ## Source & traceability
 
 - **Mantis:** [#0000056](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=56) (project: FA - Inventory Taking Module)
-- **Import log:** [`ProjectDcs/MANTIS-IMPORT.md`](MANTIS-IMPORT.md)
+- **Import log:** [`ProjectDcs/MANTIS-IMPORT.md`](../MANTIS-IMPORT.md)
 - **Doc:** `UC-IC-007-inventory-taking-module-import-csv.md`
 - **Original Mantis status:** new / open
 

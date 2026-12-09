@@ -1,5 +1,7 @@
 # UC-IC-012 — Holding Tank Config [FReq]
 
+> **ARCHIVED** — superseded by `ksf_FA_InventoryCount/ProjectDcs/UC-IC-004-configure-holding-tank-install-schema-and-secure.md`. Retained for Mantis provenance; do not edit.
+
 @BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000178
 Status: Imported (open / open) — needs review
 Module: ksf_FA_InventoryCount
@@ -21,16 +23,18 @@ As part of the module configuration variables, store the HOLDING tank location.
 
 ## Relationships
 
-**Parent:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-011-have-holding-tank-for-over-under-breq.md` ([#0000177](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=177))
+**Superseded by:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-004-configure-holding-tank-install-schema-and-secure.md`
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/archive/UC-IC-011-have-holding-tank-for-over-under-breq.md` ([#0000177](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=177))
 
 **Children:** _none_
 
-**Related:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-013-fa-core-transfer-allows-a-blank-location-freq.md` ([#0000179](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=179))
+**Related:** `ksf_FA_InventoryCount/ProjectDcs/archive/UC-IC-013-fa-core-transfer-allows-a-blank-location-freq.md` ([#0000179](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=179))
 
 ## Source & traceability
 
 - **Mantis:** [#0000178](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=178) (project: FA - Inventory Taking Module)
-- **Import log:** [`ProjectDcs/MANTIS-IMPORT.md`](MANTIS-IMPORT.md)
+- **Import log:** [`ProjectDcs/MANTIS-IMPORT.md`](../MANTIS-IMPORT.md)
 - **Doc:** `UC-IC-012-holding-tank-config-freq.md`
 - **Original Mantis status:** open / open
 

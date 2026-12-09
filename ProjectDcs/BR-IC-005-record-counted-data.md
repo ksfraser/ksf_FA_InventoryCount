@@ -30,6 +30,10 @@ Do we have a "rack location" Breq? Then we could count against a rack. Would the
 
 ## Relationships
 
+**Tests:** UAT-IC-005, UT-IC-005-001-001
+
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-005-record-and-report-counted-data.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

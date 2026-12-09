@@ -222,12 +222,12 @@ Mantis source link and points back to this import log.
 
 | Mantis | Type | Doc |
 |---|---|---|
-| [#0000055](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=55) | UC | [`UC-IC-006-inventory-taking-module-recognize-foreign-codes.md`](UC-IC-006-inventory-taking-module-recognize-foreign-codes.md) |
-| [#0000056](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=56) | UC | [`UC-IC-007-inventory-taking-module-import-csv.md`](UC-IC-007-inventory-taking-module-import-csv.md) |
-| [#0000170](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=170) | UC | [`UC-IC-008-count-inventory-breq.md`](UC-IC-008-count-inventory-breq.md) |
-| [#0000175](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=175) | UC | [`UC-IC-009-report-last-counted-date-breq.md`](UC-IC-009-report-last-counted-date-breq.md) |
-| [#0000176](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=176) | UC | [`UC-IC-010-report-items-not-counted-in-x-days-breq.md`](UC-IC-010-report-items-not-counted-in-x-days-breq.md) |
-| [#0000177](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=177) | UC | [`UC-IC-011-have-holding-tank-for-over-under-breq.md`](UC-IC-011-have-holding-tank-for-over-under-breq.md) |
-| [#0000178](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=178) | UC | [`UC-IC-012-holding-tank-config-freq.md`](UC-IC-012-holding-tank-config-freq.md) |
-| [#0000179](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=179) | UC | [`UC-IC-013-fa-core-transfer-allows-a-blank-location-freq.md`](UC-IC-013-fa-core-transfer-allows-a-blank-location-freq.md) |
+| [#0000055](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=55) | UC | [`archive/UC-IC-006-inventory-taking-module-recognize-foreign-codes.md`](archive/UC-IC-006-inventory-taking-module-recognize-foreign-codes.md) |
+| [#0000056](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=56) | UC | [`archive/UC-IC-007-inventory-taking-module-import-csv.md`](archive/UC-IC-007-inventory-taking-module-import-csv.md) |
+| [#0000170](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=170) | UC | [`archive/UC-IC-008-count-inventory-breq.md`](archive/UC-IC-008-count-inventory-breq.md) |
+| [#0000175](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=175) | UC | [`archive/UC-IC-009-report-last-counted-date-breq.md`](archive/UC-IC-009-report-last-counted-date-breq.md) |
+| [#0000176](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=176) | UC | [`archive/UC-IC-010-report-items-not-counted-in-x-days-breq.md`](archive/UC-IC-010-report-items-not-counted-in-x-days-breq.md) |
+| [#0000177](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=177) | UC | [`archive/UC-IC-011-have-holding-tank-for-over-under-breq.md`](archive/UC-IC-011-have-holding-tank-for-over-under-breq.md) |
+| [#0000178](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=178) | UC | [`archive/UC-IC-012-holding-tank-config-freq.md`](archive/UC-IC-012-holding-tank-config-freq.md) |
+| [#0000179](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=179) | UC | [`archive/UC-IC-013-fa-core-transfer-allows-a-blank-location-freq.md`](archive/UC-IC-013-fa-core-transfer-allows-a-blank-location-freq.md) |
 | [#0002668](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2668) | BR | [`BR-IC-005-record-counted-data.md`](BR-IC-005-record-counted-data.md) |

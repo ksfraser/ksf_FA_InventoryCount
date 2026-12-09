@@ -12,3 +12,9 @@ The system SHALL expose a module configuration value (inv_count_holdtank) identi
 ## Traceability
 
 - UT-IC-004-001-001
+
+## Relationships
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/BR-IC-004-configurable-auditable-security.md`
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-004-configure-holding-tank-install-schema-and-secure.md`
+**Tests:** UAT-IC-004, UT-IC-004-001-001

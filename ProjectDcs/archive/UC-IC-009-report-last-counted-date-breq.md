@@ -1,5 +1,7 @@
 # UC-IC-009 — Report last counted date [BReq]
 
+> **ARCHIVED** — superseded by `ksf_FA_InventoryCount/ProjectDcs/UC-IC-005-record-and-report-counted-data.md`. Retained for Mantis provenance; do not edit.
+
 @BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000175
 Status: Imported (new / open) — needs review
 Module: ksf_FA_InventoryCount
@@ -15,7 +17,9 @@ Have a report that lists the last count date for an item.
 
 ## Relationships
 
-**Parent:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-008-count-inventory-breq.md` ([#0000170](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=170))
+**Superseded by:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-005-record-and-report-counted-data.md`
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/archive/UC-IC-008-count-inventory-breq.md` ([#0000170](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=170))
 
 **Children:** _none_
 
@@ -24,7 +28,7 @@ Have a report that lists the last count date for an item.
 ## Source & traceability
 
 - **Mantis:** [#0000175](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=175) (project: FA - Inventory Taking Module)
-- **Import log:** [`ProjectDcs/MANTIS-IMPORT.md`](MANTIS-IMPORT.md)
+- **Import log:** [`ProjectDcs/MANTIS-IMPORT.md`](../MANTIS-IMPORT.md)
 - **Doc:** `UC-IC-009-report-last-counted-date-breq.md`
 - **Original Mantis status:** new / open
 

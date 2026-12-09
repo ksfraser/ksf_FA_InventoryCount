@@ -12,3 +12,9 @@ The system SHALL resolve a scanned code to a master stock id by exact stock_id, 
 ## Traceability
 
 - UT-IC-001-002-001
+
+## Relationships
+
+**Parent:** `ksf_FA_InventoryCount/ProjectDcs/BR-IC-001-perform-inventory-counts.md`
+**Use Cases:** `ksf_FA_InventoryCount/ProjectDcs/UC-IC-001-perform-an-inventory-count.md`
+**Tests:** UAT-IC-001, UT-IC-001-002-001
