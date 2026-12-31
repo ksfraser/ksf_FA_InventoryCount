@@ -48,11 +48,10 @@ class DbCountRepositoryTest extends TestCase
                 }
                 return [];
             }
-            public function execute(string $sql, array $params = []): int
+            public function execute(string $sql, array $params = []): void
             {
                 $this->statements[] = $sql;
                 $this->params[] = $params;
-                return 1;
             }
             public function lastInsertId(): ?int
             {
@@ -117,9 +116,8 @@ class DbCountRepositoryTest extends TestCase
             {
                 return [];
             }
-            public function execute(string $sql, array $params = []): int
+            public function execute(string $sql, array $params = []): void
             {
-                return 0;
             }
             public function lastInsertId(): ?int
             {
